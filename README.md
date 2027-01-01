@@ -1,4 +1,4 @@
-# AI Personal Stylist and Smart Wardrobe
+# VESTRA
 
 A mobile app (React Native, Expo, TypeScript) that catalogues your wardrobe, suggests outfits from clothes you own, previews them on your photo and tracks fashion spending. Built and tried on iPhone through Expo Go.
 
